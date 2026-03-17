@@ -1,0 +1,19 @@
+# Environments
+SpamENV/
+env/
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+
+# Project output / data
+results/
+logs/
+*.png
+# Optionally ignore the dataset if it's large and you don't want it checked into version control
+# SMSSpamCollection
